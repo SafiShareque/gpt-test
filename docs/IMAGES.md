@@ -16,3 +16,12 @@ Upload as JPG with exactly these names (not `.jpg.png`). Square, about 1000 x 10
 | shrikhand.jpg | Shrikhand | In place |
 
 If you upload a PNG or a very large file, it still works but loads slowly on phones.
+
+## Logo files
+
+| File | Used for |
+|---|---|
+| site/images/logo.png | Full "Lokseva Dairy, Nourishing India" badge in the footer (on a white disc in dark mode) |
+| site/images/logo-mark.png | Map mark next to the name in the header |
+| site/favicon.png | Browser tab icon (64 x 64) |
+| site/apple-touch-icon.png | Icon when the site is saved to a phone home screen (180 x 180) |
