@@ -10,6 +10,12 @@ Versions follow `MAJOR.MINOR.PATCH`:
 
 ## [Unreleased]
 
+### Added
+- Official Lokseva logo: map mark in the header, full "Nourishing India" badge in the footer
+- Browser tab icon and phone home-screen icon from the logo
+- Footer icon buttons: Instagram (@loksevadairy), WhatsApp, Google reviews, and Email (loksevadoodhdairy@gmail.com)
+- Email address in the footer contact details and in the search-engine business data
+
 ## [1.0.0] - 2026-11-27
 
 First live version of the Lokseva Doodh Dairy website.
